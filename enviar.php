@@ -14,14 +14,17 @@ function respond(int $code, bool $success, string $message): never {
     echo json_encode(['success' => $success, 'message' => $message], JSON_UNESCAPED_UNICODE);
     exit;
 }
+// Esto lee el archivo .env de la raíz y lo inyecta a $_ENV y $_SERVER
+$dotenv = Dotenv\Dotenv::createImmutable(__DIR__);
+$dotenv->load();
 
 // ---------- CONFIG (idealmente desde variables de entorno o un archivo fuera del webroot) ----------
 $esLocal = in_array($_SERVER['REMOTE_ADDR'] ?? '', ['127.0.0.1', '::1'], true);
 $config = [
-    'smtp_host'  => getenv('SMTP_HOST') ?: 'smtp.zoho.mx',
-    'smtp_user'  => getenv('SMTP_USER') ?: 'no-reply@pikero.mx',
-    'smtp_pass'  => getenv('SMTP_PASS') ?: '',
-    'smtp_port'  => (int)(getenv('SMTP_PORT') ?: 587),
+    'smtp_host'  => $_ENV['SMTP_HOST'] ?? 'smtp.zoho.mx',
+    'smtp_user'  => $_ENV['SMTP_USER'] ?? 'no-reply@pikero.mx',
+    'smtp_pass'  => $_ENV['SMTP_PASS'] ?? '',
+    'smtp_port'  => (int)($_ENV['SMTP_PORT'] ?? 587),
     'from_email' => 'no-reply@pikero.mx',   // debe ser de TU dominio (SPF/DKIM)
     'from_name'  => 'Formulario Web',
     'to_email'   => 'contacto@pikero.mx',
@@ -88,9 +91,7 @@ if ($mensaje === '' || mb_strlen($mensaje) > 5000) {
     respond(422, false, 'El mensaje es obligatorio (máx. 5000 caracteres).');
 }
 
-print_r($config);
-var_dump(getenv('APP_ENV'), $_SERVER['APP_ENV'] ?? null, $_ENV['APP_ENV'] ?? null);
-die();
+
 // ---------- 7. Enviar ----------
 // ---------- 7. Enviar ----------
 date_default_timezone_set('America/Mexico_City');
