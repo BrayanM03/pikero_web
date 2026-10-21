@@ -88,6 +88,10 @@ if ($mensaje === '' || mb_strlen($mensaje) > 5000) {
     respond(422, false, 'El mensaje es obligatorio (máx. 5000 caracteres).');
 }
 
+print_r($config);
+var_dump(getenv('APP_ENV'), $_SERVER['APP_ENV'] ?? null, $_ENV['APP_ENV'] ?? null);
+die();
+// ---------- 7. Enviar ----------
 // ---------- 7. Enviar ----------
 date_default_timezone_set('America/Mexico_City');
 
