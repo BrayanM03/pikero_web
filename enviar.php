@@ -93,8 +93,6 @@ if ($mensaje === '' || mb_strlen($mensaje) > 5000) {
 
 
 // ---------- 7. Enviar ----------
-print_r($config);
-die();
 date_default_timezone_set('America/Mexico_City');
 
 try {
