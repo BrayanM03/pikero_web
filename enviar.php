@@ -21,7 +21,7 @@ $dotenv->load();
 // ---------- CONFIG (idealmente desde variables de entorno o un archivo fuera del webroot) ----------
 $esLocal = in_array($_SERVER['REMOTE_ADDR'] ?? '', ['127.0.0.1', '::1'], true);
 $config = [
-    'smtp_host'  => $_ENV['SMTP_HOST'] ?? 'smtp.zoho.mx',
+    'smtp_host'  => $_ENV['SMTP_HOST'] ?? 'smtp.zoho.com',
     'smtp_user'  => $_ENV['SMTP_USER'] ?? 'no-reply@pikero.mx',
     'smtp_pass'  => $_ENV['SMTP_PASS'] ?? '',
     'smtp_port'  => (int)($_ENV['SMTP_PORT'] ?? 587),
