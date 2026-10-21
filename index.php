@@ -6,6 +6,7 @@
     <title>Pikero - Software de gestión para ferreterías</title>
     <meta name="description" content="Controla las ventas, el inventario, la caja y las sucursales de tu ferretería con Pikero, el sistema de gestión diseñado para tu negocio.">
     
+    <link rel="shortcut icon" href="img/icon-48x48.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -130,7 +131,11 @@
                         Sistema de Gestión Comercial
                     </div>
                     <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-brand-dark tracking-tight leading-tight mb-6">
-                        Controla las ventas y el inventario de tu ferretería desde un <span class="text-brand-blue">solo sistema</span>.
+                        Controla las ventas y el inventario de tu
+                        <span id="type-business" class="inline-block transition-all duration-500 ease-in-out transform opacity-100 translate-y-0 text-brand-blue">
+                            ferretería
+                        </span>
+                        desde un <span class="text-brand-blue">solo sistema</span>.
                     </h1>
                     <p class="text-lg sm:text-xl text-slate-600 mb-8 max-w-2xl leading-relaxed">
                         Pikero centraliza tu operación diaria. Olvídate de los cuadernos y las hojas de cálculo: agiliza tu mostrador, organiza tu almacén y administra tus sucursales con precisión.
@@ -147,27 +152,29 @@
 
                 <div class="lg:w-1/2 w-full mt-10 lg:mt-0">
                     <!-- Placeholder Visual -->
-                    <div class="relative w-full aspect-video bg-gradient-to-br from-slate-200 to-slate-100 rounded-2xl shadow-xl overflow-hidden border border-slate-200 flex items-center justify-center">
+                    <img src="img/isometrico.png" class="max-w-full h-auto rounded-lg" alt="Interfaz de Pikero">
+                  <!--   <div class="relative w-full aspect-video bg-gradient-to-br from-slate-200 to-slate-100 rounded-2xl shadow-xl overflow-hidden border border-slate-200 flex items-center justify-center">
                         <div class="absolute inset-0 bg-white [url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjAiIGhlaWdodD0iMjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9IiNlNTRlNzEiIGZpbGwtb3BhY2l0eT0iMC4xIi8+PC9zdmc+')] opacity-50"></div>
                         <div class="z-10 text-center bg-white/80 backdrop-blur-sm rounded-xl border border-white/50 shadow-sm mx-4">
-                             <img src="ui.png" class="max-w-full h-auto rounded-lg shadow-md" alt="Interfaz de Pikero">
-                            <!-- <svg class="w-12 h-12 text-brand-blue mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                             <svg class="w-12 h-12 text-brand-blue mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
                             <p class="text-brand-dark font-semibold text-lg">Visual Conceptual</p>
-                            <p class="text-slate-500 text-sm">Mostrador en operación o Interfaz de inventario de Pikero</p> -->
+                            <p class="text-slate-500 text-sm">Mostrador en operación o Interfaz de inventario de Pikero</p>
                         </div>
-                    </div>
+                    </div> -->
                 </div>
 
             </div>
         </div>
     </section>
 
+    <?php include 'seccion-modulos.php'; ?>
+
     <!-- 3. Problema / Solución -->
     <section class="py-16 bg-white border-b border-slate-100">
         <div class="max-w-4xl mx-auto px-4 text-center">
             <h2 class="text-3xl font-bold text-brand-dark mb-6">Ponle fin al caos operativo</h2>
             <p class="text-lg text-slate-600 leading-relaxed">
-                Administrar una ferretería implica manejar cientos de artículos, clientes constantes y múltiples movimientos de caja. <strong class="text-brand-dark">Pikero pone el orden que necesitas.</strong> Registra ventas en segundos, cuadra tu caja sin faltantes misteriosos, controla las compras a proveedores y conoce exactamente qué tienes en el inventario en todo momento.
+                Administrar una negocio implica manejar cientos de artículos/servicios, clientes constantes y múltiples movimientos de caja. <strong class="text-brand-dark">Pikero pone el orden que necesitas.</strong> Registra ventas en segundos, cuadra tu caja sin faltantes misteriosos, controla las compras a proveedores y conoce exactamente qué tienes en el inventario en todo momento.
             </p>
         </div>
     </section>
@@ -221,7 +228,6 @@
                         <li class="flex items-start"><span class="text-brand-green mr-2">✓</span> Catálogo de clientes y proveedores.</li>
                         <li class="flex items-start"><span class="text-brand-green mr-2">✓</span> Operación de múltiples sucursales.</li>
                         <li class="flex items-start"><span class="text-brand-green mr-2">✓</span> Gestión de usuarios en el sistema.</li>
-                        <li class="flex items-start"><span class="text-brand-green mr-2">✓</span> Asignación de roles y permisos.</li>
                     </ul>
                 </div>
 
@@ -249,10 +255,10 @@
             <!-- Bloque Enfoque -->
             <div class="flex flex-col lg:flex-row items-center gap-12">
                 <div class="lg:w-1/2">
-                    <img src="Captura de pantalla 2026-09-22 a la(s) 5.14.29 p.m..png" alt="Icono Pikero" class="w-32 h-32 object-contain mb-6 opacity-90 drop-shadow-md">
-                    <h2 class="text-3xl font-extrabold text-brand-dark mb-4">Pensado para ferreterías, adaptable a tu comercio</h2>
+                    <img src="img/logo.jpg" alt="Icono Pikero" class="w-64 h-64 object-contain opacity-90">
+                    <h2 class="text-3xl font-extrabold text-brand-dark mb-4">Pikero es adaptable a tu comercio</h2>
                     <p class="text-lg text-slate-600 mb-6">
-                        Pikero nació entendiendo la complejidad de una ferretería: ventas por pieza, caja, miles de productos en catálogo y gestión rápida de mostrador. 
+                        Pikero nació entendiendo la complejidad de un negocio: ventas por pieza, caja, productos en catálogo y gestión rápida de mostrador. 
                     </p>
                     <p class="text-lg text-slate-600">
                         Esta robustez lo hace una excelente herramienta adaptable a otros comercios similares que requieran un control estricto de inventario, registro de ventas al cliente y administración de compras a proveedores.
@@ -271,7 +277,7 @@
             </div>
 
             <!-- Bloque Multi-sucursal -->
-            <div class="flex flex-col-reverse lg:flex-row items-center gap-12">
+           <!--  <div class="flex flex-col-reverse lg:flex-row items-center gap-12">
                 <div class="lg:w-1/2 w-full">
                     <div class="relative w-full aspect-video bg-slate-800 rounded-2xl shadow-xl overflow-hidden border border-slate-700 flex items-center justify-center">
                         <div class="text-center p-6 bg-slate-900/80 rounded-xl mx-4">
@@ -291,7 +297,7 @@
                         Mantén la seguridad de tu información gracias a la gestión de usuarios. Crea roles específicos y otorga permisos únicamente a las secciones que cada empleado necesita para operar, protegiendo tus datos sensibles e historiales financieros.
                     </p>
                 </div>
-            </div>
+            </div> -->
 
         </div>
     </section>
@@ -300,9 +306,9 @@
     <section class="py-16 bg-brand-blue text-white">
         <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <svg class="w-16 h-16 mx-auto mb-6 text-blue-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
-            <h2 class="text-3xl font-bold mb-4">Facturación integrada con Facturama</h2>
+            <h2 class="text-3xl font-bold mb-4">Facturación integrada con ©Facturama</h2>
             <p class="text-lg text-blue-100 max-w-3xl mx-auto mb-8">
-                Agiliza el cobro en mostrador. Pikero cuenta con funciones de facturación a través de nuestra integración directa con <strong>Facturama</strong>. Genera el documento fiscal para tus clientes en el momento de la venta sin tener que saltar entre diferentes plataformas.
+                Agiliza el cobro en mostrador. Pikero cuenta con funciones de facturación a través de nuestra integración directa con <strong>©Facturama</strong>. Genera el documento fiscal para tus clientes en el momento de la venta sin tener que saltar entre diferentes plataformas.
             </p>
         </div>
     </section>
@@ -367,7 +373,7 @@
                 
                 <!-- CTA Info -->
                 <div class="lg:w-5/12 bg-brand-dark p-10 lg:p-16 text-white flex flex-col justify-center">
-                    <h2 class="text-3xl font-bold mb-6">Toma el control de tu ferretería hoy mismo</h2>
+                    <h2 class="text-3xl font-bold mb-6">Toma el control de tu negocio hoy mismo</h2>
                     <p class="text-slate-300 text-lg mb-8">
                         Déjanos tus datos para solicitar una demostración o resolver cualquier duda sobre cómo Pikero puede organizar tu negocio. Nuestro equipo te contactará a la brevedad.
                     </p>
@@ -378,7 +384,7 @@
                         </div>
                         <div class="flex items-center text-slate-300">
                             <svg class="w-6 h-6 mr-3 text-brand-orange" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
-                            <span contenteditable="true" class="focus-ring outline-none border-b border-transparent hover:border-slate-500">+52 (55) 1234 5678</span>
+                            <span contenteditable="true" class="focus-ring outline-none border-b border-transparent hover:border-slate-500">+52 868 3 677347</span>
                         </div>
                     </div>
                 </div>
@@ -398,6 +404,7 @@
                             <input type="email" id="correo" name="correo" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-brand-green focus:border-brand-green outline-none transition-colors" placeholder="correo@empresa.com">
                             <p class="text-red-500 text-xs mt-1 hidden" id="err-correo">Por favor, ingresa un correo válido.</p>
                         </div>
+                        <input type="text" name="website" id="website" class="hidden" tabindex="-1" autocomplete="off">
                         <div>
                             <label for="mensaje" class="block text-sm font-medium text-slate-700 mb-1">Mensaje o comentarios</label>
                             <textarea id="mensaje" name="mensaje" rows="4" required class="w-full px-4 py-3 rounded-lg border border-slate-300 focus:ring-2 focus:ring-brand-green focus:border-brand-green outline-none transition-colors resize-none" placeholder="Me interesa una demostración de Pikero para mi ferretería..."></textarea>
@@ -429,7 +436,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
                 <div class="col-span-1 md:col-span-1">
-                    <img class="h-8 w-auto mb-6 grayscale opacity-80" src="Captura de pantalla 2026-09-22 a la(s) 5.14.53 p.m..png" alt="Pikero Logo">
+                    <img class="w-32 mb-6 grayscale opacity-80" src="img/logo-sin-bg.png" alt="Pikero Logo">
                     <p class="text-slate-500 text-sm leading-relaxed">
                         Sistema de gestión integral para optimizar ventas, caja, inventario y sucursales.
                     </p>
@@ -468,7 +475,7 @@
                     &copy; 2026 Pikero. Todos los derechos reservados.
                 </p>
                 <div class="mt-4 md:mt-0 flex space-x-6">
-                    <img src="Captura de pantalla 2026-09-22 a la(s) 5.14.29 p.m..png" alt="Icono Pikero" class="h-6 w-6 grayscale opacity-40">
+                    <img src="img/icon-48x48.png" alt="Icono Pikero" class="h-6 w-6 grayscale opacity-40">
                 </div>
             </div>
         </div>
@@ -509,54 +516,135 @@
             const toast = document.getElementById('success-toast');
             const closeToastBtn = document.getElementById('close-toast');
 
-            form.addEventListener('submit', function(e) {
-                e.preventDefault(); // Evitar recarga
-                
-                let isValid = true;
-                const nombre = document.getElementById('nombre');
-                const correo = document.getElementById('correo');
-                const mensaje = document.getElementById('mensaje');
+            form.addEventListener('submit', async function (e) {
+    e.preventDefault();
 
-                // Basic Validations
-                if (!nombre.value.trim()) {
-                    document.getElementById('err-nombre').classList.remove('hidden');
-                    isValid = false;
-                } else {
-                    document.getElementById('err-nombre').classList.add('hidden');
-                }
+    let isValid = true;
+    const nombre = document.getElementById('nombre');
+    const correo = document.getElementById('correo');
+    const mensaje = document.getElementById('mensaje');
+    const honeypot = document.getElementById('website');
+    const submitBtn = form.querySelector('button[type="submit"]');
 
-                const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-                if (!correo.value.trim() || !emailRegex.test(correo.value)) {
-                    document.getElementById('err-correo').classList.remove('hidden');
-                    isValid = false;
-                } else {
-                    document.getElementById('err-correo').classList.add('hidden');
-                }
+    // Validaciones básicas
+    if (!nombre.value.trim()) {
+        document.getElementById('err-nombre').classList.remove('hidden');
+        isValid = false;
+    } else {
+        document.getElementById('err-nombre').classList.add('hidden');
+    }
 
-                if (!mensaje.value.trim()) {
-                    document.getElementById('err-mensaje').classList.remove('hidden');
-                    isValid = false;
-                } else {
-                    document.getElementById('err-mensaje').classList.add('hidden');
-                }
+    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if (!correo.value.trim() || !emailRegex.test(correo.value)) {
+        document.getElementById('err-correo').classList.remove('hidden');
+        isValid = false;
+    } else {
+        document.getElementById('err-correo').classList.add('hidden');
+    }
 
-                // If valid, show success toast and reset form
-                if (isValid) {
-                    toast.classList.add('show');
-                    form.reset();
-                    
-                    // Auto hide after 5 seconds
-                    setTimeout(() => {
-                        toast.classList.remove('show');
-                    }, 5000);
-                }
-            });
+    if (!mensaje.value.trim()) {
+        document.getElementById('err-mensaje').classList.remove('hidden');
+        isValid = false;
+    } else {
+        document.getElementById('err-mensaje').classList.add('hidden');
+    }
+
+    if (!isValid) return;
+
+    // Estado de carga (evita doble envío)
+    const originalText = submitBtn.textContent;
+    submitBtn.disabled = true;
+    submitBtn.textContent = 'Enviando...';
+
+    try {
+        const response = await fetch('enviar.php', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+                nombre: nombre.value.trim(),
+                correo: correo.value.trim(),
+                mensaje: mensaje.value.trim(),
+                website: honeypot ? honeypot.value : ''
+            })
+        });
+
+        const data = await response.json().catch(() => ({}));
+
+        if (response.ok && data.success) {
+            showToast('¡Mensaje enviado correctamente!', true);
+            form.reset();
+        } else {
+            showToast(data.message || 'No se pudo enviar el mensaje. Intenta de nuevo.', false);
+        }
+    } catch (err) {
+        showToast('Error de conexión. Intenta más tarde.', false);
+    } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalText;
+    }
+});
+
+let toastTimer;
+function showToast(text, ok) {
+    const msgEl = toast.querySelector('[data-toast-text]') || toast;
+    msgEl.textContent = text;
+    toast.classList.toggle('error', !ok); // define .error en tu CSS si quieres otro color
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => toast.classList.remove('show'), 5000);
+}
 
             // Close Toast manually
             closeToastBtn.addEventListener('click', () => {
                 toast.classList.remove('show');
             });
+
+
+
+    const businessSpan = document.getElementById('type-business');
+    
+    // Lista de negocios que maneja Pikero
+    const negocios = [
+        'ferretería',
+        'llantera',
+        'refaccionaria',
+        'abarrotes',
+        'comercializadora',
+        'electrónica',
+        'negocio'
+    ];
+
+    let index = 0;
+    const intervalTime = 2200; // Cambio cada 3 segundos (3000 ms)
+
+    setInterval(() => {
+        // 1. Iniciar animación de salida (Desaparecer y subir ligeramente)
+        businessSpan.classList.remove('opacity-100', 'translate-y-0');
+        businessSpan.classList.add('opacity-0', '-translate-y-2');
+
+        // 2. Esperar a que termine la animación de salida (500ms) para cambiar el texto
+        setTimeout(() => {
+            index = (index + 1) % negocios.length;
+            businessSpan.textContent = negocios[index];
+
+            // Preparar el elemento desde abajo antes de mostrarlo
+            businessSpan.classList.remove('-translate-y-2');
+            businessSpan.classList.add('translate-y-2');
+
+            // 3. Reaparecer con animación suave
+            requestAnimationFrame(() => {
+                businessSpan.classList.remove('opacity-0', 'translate-y-2');
+                businessSpan.classList.add('opacity-100', 'translate-y-0');
+            });
+        }, 500); // Coincide con duration-500 de Tailwind
+
+    }, intervalTime);
         });
+
+       
     </script>
 </body>
 </html>
