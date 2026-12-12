@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pikero - Software de gestión para ferreterías</title>
+    <title>Pikero - Sistema para negocios</title>
     <meta name="description" content="Controla las ventas, el inventario, la caja y las sucursales de tu ferretería con Pikero, el sistema de gestión diseñado para tu negocio.">
     
     <link rel="shortcut icon" href="img/icon-48x48.png" />
@@ -77,7 +77,7 @@
                 <!-- Logo -->
                 <div class="flex-shrink-0 flex items-center">
                     <a href="#" class="focus-ring rounded-md">
-                        <img class="h-20 w-auto" src="logo.png" alt="Pikero - Logo">
+                        <img class="h-20 w-auto" src="img/logo.png" alt="Pikero - Logo">
                     </a>
                 </div>
                 
@@ -255,7 +255,7 @@
             <!-- Bloque Enfoque -->
             <div class="flex flex-col lg:flex-row items-center gap-12">
                 <div class="lg:w-1/2">
-                    <img src="img/logo.jpg" alt="Icono Pikero" class="w-64 h-64 object-contain opacity-90">
+                    <img src="img/logo.png" alt="Icono Pikero" class="w-64 h-64 object-contain opacity-90">
                     <h2 class="text-3xl font-extrabold text-brand-dark mb-4">Pikero es adaptable a tu comercio</h2>
                     <p class="text-lg text-slate-600 mb-6">
                         Pikero nació entendiendo la complejidad de un negocio: ventas por pieza, caja, productos en catálogo y gestión rápida de mostrador. 
@@ -436,7 +436,7 @@
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
                 <div class="col-span-1 md:col-span-1">
-                    <img class="w-32 mb-6 grayscale opacity-80" src="img/logo-sin-bg.png" alt="Pikero Logo">
+                    <img class="w-32 mb-6 grayscale opacity-80" src="img/logo.png" alt="Pikero Logo">
                     <p class="text-slate-500 text-sm leading-relaxed">
                         Sistema de gestión integral para optimizar ventas, caja, inventario y sucursales.
                     </p>
